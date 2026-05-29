@@ -1,0 +1,185 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'ClkGen|altpll_component|auto_generated|pll1|clk[3]'
+Slack : -8.078
+TNS   : -240.430
+
+Type  : Slow 1200mV 85C Model Setup 'ClkGen|altpll_component|auto_generated|pll1|clk[1]'
+Slack : -0.171
+TNS   : -0.171
+
+Type  : Slow 1200mV 85C Model Setup 'ClkGen|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 0.353
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Setup 'ClkGen|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 181.030
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'ClkGen|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 0.404
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'ClkGen|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 0.409
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'ClkGen|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 17.122
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'ClkGen|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 194.659
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Recovery 'ClkGen|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 177.118
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Removal 'ClkGen|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 3.105
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'ClkGen|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 99.700
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'ClkGen|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 99.705
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'ClkGen|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 99.706
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'ClkGen|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 99.751
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'GClock'
+Slack : 99.891
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'ClkGen|altpll_component|auto_generated|pll1|clk[3]'
+Slack : -6.850
+TNS   : -203.717
+
+Type  : Slow 1200mV 0C Model Setup 'ClkGen|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 0.324
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'ClkGen|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 0.800
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'ClkGen|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 181.160
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'ClkGen|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 0.356
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'ClkGen|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 0.366
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'ClkGen|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 17.103
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'ClkGen|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 194.682
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Recovery 'ClkGen|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 178.602
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Removal 'ClkGen|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 2.823
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'ClkGen|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 99.688
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'ClkGen|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 99.690
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'ClkGen|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 99.690
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'ClkGen|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 99.754
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'GClock'
+Slack : 99.887
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'ClkGen|altpll_component|auto_generated|pll1|clk[3]'
+Slack : -1.110
+TNS   : -29.533
+
+Type  : Fast 1200mV 0C Model Setup 'ClkGen|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 2.794
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'ClkGen|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 2.928
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'ClkGen|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 182.070
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'ClkGen|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 0.181
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'ClkGen|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 0.183
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'ClkGen|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 16.833
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'ClkGen|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 194.498
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Recovery 'ClkGen|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 185.799
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Removal 'ClkGen|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 1.471
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'GClock'
+Slack : 99.574
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'ClkGen|altpll_component|auto_generated|pll1|clk[0]'
+Slack : 99.753
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'ClkGen|altpll_component|auto_generated|pll1|clk[2]'
+Slack : 99.754
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'ClkGen|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 99.755
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'ClkGen|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 99.780
+TNS   : 0.000
+
+------------------------------------------------------------

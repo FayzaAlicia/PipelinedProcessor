@@ -1,0 +1,161 @@
+m255
+K3
+13
+cModel Technology
+Z0 dH:\foyar051\Documents\CEG 3156\Lab 3\simulation\qsim
+vclk_div
+Z1 !s100 QCC66^H85fei81:@iBz^R2
+Z2 IWzE40WUidB^7Xcn^65^T21
+Z3 Vh[M23[c>8>[_?X=jADjTW1
+Z4 dH:\foyar051\Documents\CEG 3156\Lab 3\simulation\qsim
+Z5 w1752456539
+Z6 8Lab3.vo
+Z7 FLab3.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|Lab3.vo|
+Z10 o-work work -O0
+Z11 !s108 1752456541.776000
+Z12 !s107 Lab3.vo|
+!i10b 1
+!s85 0
+!s101 -O0
+vclk_div_vlg_check_tst
+Z13 !s100 kDWI_=8?m5[o_=mj3YmF@0
+Z14 I9L>odlnVl32?G1jk5cRc53
+Z15 VmFIGDNPBYQJZkVMUkaBY]1
+R4
+Z16 w1752456537
+Z17 8Lab3.vt
+Z18 FLab3.vt
+L0 57
+R8
+r1
+31
+Z19 !s108 1752456541.962000
+Z20 !s107 Lab3.vt|
+Z21 !s90 -work|work|Lab3.vt|
+R10
+!i10b 1
+!s85 0
+!s101 -O0
+vclk_div_vlg_sample_tst
+Z22 !s100 D_TWNU6E<CUNm<DDfD0_Z2
+Z23 I7LhG9M;P6@J?G]lKJk^?Z3
+Z24 Vkonm2DO5C8DDz;hzln[n33
+R4
+R16
+R17
+R18
+L0 29
+R8
+r1
+31
+R19
+R20
+R21
+R10
+!i10b 1
+!s85 0
+!s101 -O0
+vclk_div_vlg_vec_tst
+Z25 Im2]H8:?Cg_6?eNME^Qi8c1
+Z26 VO42d3ScKXb9ORz9QAXMVO0
+R4
+R16
+R17
+R18
+Z27 L0 314
+R8
+r1
+31
+R19
+R20
+R21
+R10
+Z28 !s100 >C@oDWbR8NJZnN8e?Z63H0
+!i10b 1
+!s85 0
+!s101 -O0
+vMIPSProcessor
+Z29 I^OB?8zf>:cOeV^4OCB8YS3
+Z30 Vil41`@MMZa^U>L2]1PgO42
+R4
+Z31 w1752604330
+R6
+R7
+L0 31
+R8
+r1
+31
+R9
+R10
+Z32 n@m@i@p@s@processor
+!i10b 1
+Z33 !s100 7RCD7>_3GWCWMIP5HhCT01
+!s85 0
+Z34 !s108 1752604335.212000
+R12
+!s101 -O0
+vMIPSProcessor_vlg_check_tst
+!i10b 1
+Z35 !s100 UjmMVG^4_R^_V1PTUZEEQ1
+Z36 I[[91nj;NOT0H;66EzO4=Y3
+Z37 V@dK=4;bed69?IoH0EOFc71
+R4
+Z38 w1752604325
+R17
+R18
+L0 65
+R8
+r1
+!s85 0
+31
+Z39 !s108 1752604335.886000
+Z40 !s107 Lab3.vt|
+R21
+!s101 -O0
+R10
+Z41 n@m@i@p@s@processor_vlg_check_tst
+vMIPSProcessor_vlg_sample_tst
+!i10b 1
+Z42 !s100 bM0ZN2EdQ44nBU0n:<D=?3
+Z43 ImRlUcPkODhPk_gAYE`HU30
+Z44 V1LM_:KlG_jB48R?BoUef:2
+R4
+R38
+R17
+R18
+L0 29
+R8
+r1
+!s85 0
+31
+R39
+R40
+R21
+!s101 -O0
+R10
+Z45 n@m@i@p@s@processor_vlg_sample_tst
+vMIPSProcessor_vlg_vec_tst
+!i10b 1
+!s100 _AMlEBdDCRhdX^QAzSE<o0
+Id;GHgIQRM@[Z]XS=FIS_C1
+Z46 Vz=n2?0:0P=_4iS6hjoDF53
+R4
+R38
+R17
+R18
+Z47 L0 1721
+R8
+r1
+!s85 0
+31
+R39
+R40
+R21
+!s101 -O0
+R10
+Z48 n@m@i@p@s@processor_vlg_vec_tst

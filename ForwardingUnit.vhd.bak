@@ -1,0 +1,84 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.ALL;
+
+ENTITY ForwardingUnit IS
+	PORT(
+		ID_EX_rs, ID_EX_rt,EX_MEM_rd, MEM_WB_rd : IN STD_LOGIC_VECTOR(4 DOWNTO 0);
+		EX_MEM_RegWrite, MEM_WB_RegWrite : IN STD_LOGIC;
+		ForwardA, ForwardB : OUT STD_LOGIC_VECTOR(1 DOWNTO 0)
+	);
+END ForwardingUnit;
+
+ARCHITECTURE RTL OF ForwardingUnit IS
+	SIGNAL EX_MEM_rd_0, MEM_WB_rd_0, ID_EX_rs.EX_MEM_rd.EQ, ID_EX_rt.EX_MEM_rd.EQ, ID_EX_rs.MEM_WB_rd.EQ, ID_EX_rt.MEM_WB_rd.EQ : STD_LOGIC;
+	
+	COMPONENT FiveBitComparator
+        PORT(
+            i_Ai, i_Bi : IN  STD_LOGIC_VECTOR(4 DOWNTO 0);
+            o_GT, o_LT, o_EQ : OUT STD_LOGIC
+        );
+    END COMPONENT;
+	
+	BEGIN
+	
+	Comparator1: FiveBitComparator
+	PORT MAP (i_resetBar => i_resetBar,
+		i_Ai => ID_EX_rs,
+		i_Bi => EX_MEM_rd,
+		o_GT=> OPEN,
+		o_LT => OPEN,
+		o_EQ => ID_EX_rs.EX_MEM_rd.EQ
+	);
+	
+	Comparator2: FiveBitComparator
+	PORT MAP (i_resetBar => i_resetBar,
+		i_Ai => ID_EX_rt,
+		i_Bi => EX_MEM_rd,
+		o_GT=> OPEN,
+		o_LT => OPEN,
+		o_EQ => ID_EX_rt.EX_MEM_rd.EQ
+	);
+	
+	Comparator3: FiveBitComparator
+	PORT MAP (i_resetBar => i_resetBar,
+		i_Ai => ID_EX_rs,
+		i_Bi => MEM_WB_rd,
+		o_GT=> OPEN,
+		o_LT => OPEN,
+		o_EQ => ID_EX_rs.MEM_WB_rd.EQ
+	);
+	
+	Comparator4: FiveBitComparator
+	PORT MAP (i_resetBar => i_resetBar,
+		i_Ai => ID_EX_rt,
+		i_Bi => MEM_WB_rd,
+		o_GT=> OPEN,
+		o_LT => OPEN,
+		o_EQ => ID_EX_rt.MEM_WB_rd.EQ
+	);
+	
+	Comparator5: FiveBitComparator
+	PORT MAP (i_resetBar => i_resetBar,
+		i_Ai => EX_MEM_rd,
+		i_Bi => "00000",
+		o_GT=> OPEN,
+		o_LT => OPEN,
+		o_EQ => EX_MEM_rd_0
+	);
+	
+	Comparator6: FiveBitComparator
+	PORT MAP (i_resetBar => i_resetBar,
+		i_Ai => MEM_WB_rd,
+		i_Bi => "00000",
+		o_GT=> OPEN,
+		o_LT => OPEN,
+		o_EQ => MEM_WB_rd_0
+	);
+	
+	ForwardA(1) <= ID_EX_rs.EX_MEM_rd.EQ AND EX_MEM_RegWrite AND EX_MEM_rd_0;
+	ForwardA(0) <= (NOT ID_EX_rs.EX_MEM_rd.EQ AND ID_EX_rs.MEM_WB_rd.EQ) AND EX_MEM_RegWrite AND MEM_WB_rd_0;
+	ForwardB(1) <= ID_EX_rt.EX_MEM_rd.EQ AND MEM_WB_RegWrite AND  EX_MEM_rd_0;
+	ForwardB(0) <= (NOT ID_EX_rt.EX_MEM_rd.EQ AND ID_EX_rt.MEM_WB_rd.EQ) AND MEM_WB_RegWrite AND MEM_WB_rd_0;
+	
+END RTL;
+	

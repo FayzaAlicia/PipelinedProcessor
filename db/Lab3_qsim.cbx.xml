@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="Lab3_qsim">
+		<CBX_INST_ENTRY INSTANCE_NAME="|MIPSProcessor|ClockDelay:ClkGen|altpll:altpll_component" CBX_FILE_NAME="ClockDelay_altpll.v"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|MIPSProcessor|DataMemory:DataMemoryModule|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_59j1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|MIPSProcessor|InstructionMemory:InstructionModule|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_k5b1.tdf"/>
+	</PROJECT>
+</LOG_ROOT>
